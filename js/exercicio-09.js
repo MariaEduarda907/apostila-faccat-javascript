@@ -3,11 +3,10 @@ Calcular e escrever o valor do novo salário.*/
 
 document.getElementById("salario").addEventListener("click", function () {
 
-    let salario = prompt("Digite o seu salário mensal: ")
-    let percReajuste = prompt("Digite o percentual de reajuste: ")
+    let salario = parseFloat(prompt("Digite o seu salário mensal: "))
+    let percReajuste = parseFloat(prompt("Digite o percentual de reajuste: "))
     
-    let novoSalario = Number(salario) + (Number(salario) *  Number(percReajuste))/ 100
+    let novoSalario = salario + (salario * percReajuste)/ 100
 
-
-    alert("Seu novo salário é: " + novoSalario)
+    alert(`Seu novo salário é: ${novoSalario}`)
 })

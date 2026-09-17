@@ -7,8 +7,8 @@ Observação: Para testar se a sua resposta está correta saiba que 100oC = 212F
 
 document.getElementById("temperatura").addEventListener("click", function () {
 
-    let grausF = prompt("Digite o valor da temperatura em Fahrenheit: ")
-    let grausC = 5 * (Number(grausF) - 32) /9
+    let grausF = parseFloat(prompt("Digite o valor da temperatura em Fahrenheit: "))
+    let grausC = 5 * (grausF - 32) /9
 
-    alert("A temperatura em graus Celsius é: " + grausC)
+    alert(`A temperatura em graus Celsius é: ${grausC}`)
 })

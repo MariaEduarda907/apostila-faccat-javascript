@@ -4,15 +4,15 @@ de 24 horas e que o jogo pode iniciar em um dia e terminar no dia seguinte. */
 
 document.getElementById("jogoDeXadrez").addEventListener("click", function () {
 
-    let horaInicio = prompt("Digite a hora de inicio do jogo (sem minutos): ")
-    let horaFim = prompt("Digite a hora de fim do jogo (sem minutos): ")
+    let horaInicio = parseInt(prompt("Digite a hora de inicio do jogo (sem minutos): "))
+    let horaFim = parseInt(prompt("Digite a hora de fim do jogo (sem minutos): "))
 
-    if (Number(horaInicio) < Number(horaFim)) {
-        let duracao = Number(horaFim) - Number(horaInicio)
-        alert("A duração do jogo foi de: " + duracao + " horas")
-    } else if (Number(horaInicio) > Number(horaFim)) {
-        let duracao = (24 - Number(horaInicio)) + Number(horaFim)
-        alert("A duração do jogo foi de: " + duracao + " horas")
+    if (horaInicio < horaFim) {
+        let duracao = horaFim - horaInicio
+        alert(`A duração do jogo foi de: ${duracao} horas`)
+    } else if (horaInicio > horaFim) {
+        let duracao = (24 - horaInicio) + horaFim
+        alert(`A duração do jogo foi de: ${duracao} horas`)
     } else{
         alert("O jogo durou 24 horas")
     }

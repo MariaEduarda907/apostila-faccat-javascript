@@ -4,13 +4,13 @@ efetuadas. Escrever um algoritmo que leia o número de carros por ele vendidos, 
 vendas, o salário fixo e o valor que ele recebe por carro vendido. Calcule e escreva o salário final do 
 vendedor. */
 
-document.getElementById("salarioVendedor").addEventListener("click", function () {
+document.getElementById("salarioVendedorCarros").addEventListener("click", function () {
 
-    let salario = prompt("Digite o valor do salário fixo do vendedor: ")
-    let carrosVendidos = prompt("Digite a quantidade de carros vendidos: ")
-    let totalVendas = prompt("Digite o valor total das vendas: ")
-    let comissao = prompt("Digite o valor de comissão por carro vendido: ")
-    let salarioFinal = Number(salario) + (Number(carrosVendidos) * Number(comissao)) + (Number(totalVendas) * 0.05)
+    let salario = parseFloat(prompt("Digite o valor do salário fixo do vendedor: "))
+    let carrosVendidos = parseInt(prompt("Digite a quantidade de carros vendidos: "))
+    let totalVendas = parseFloat(prompt("Digite o valor total das vendas: "))
+    let comissao = parseFloat(prompt("Digite o valor de comissão por carro vendido: "))
+    let salarioFinal = salario + (carrosVendidos * comissao) + (totalVendas * 0.05)
 
-    alert("O salário final do vendedor é R$: " + salarioFinal)
+    alert(`O salário final do vendedor é R$: ${salarioFinal}`)
 })

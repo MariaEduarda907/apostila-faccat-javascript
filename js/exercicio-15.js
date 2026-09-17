@@ -2,11 +2,11 @@
 
 document.getElementById("valorPositivoNegativo").addEventListener("click", function () {
 
-    let valor = prompt("Digite um valor: ")
+    let valor = parseFloat(prompt("Digite um valor: "))
 
-    if (Number(valor) >= 0) {
-        alert("O número é positivo!")
+    if (valor >= 0) {
+        alert(`O número é positivo!`)
     } else {
-        alert("O número é negativo!")
+        alert(`O número é negativo!`)
     }
 })

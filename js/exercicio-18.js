@@ -3,7 +3,7 @@ poderá ou não votar este ano (não é necessário considerar o mês em que a p
 
 document.getElementById("podeVotar").addEventListener("click", function () {
 
-    let anoNascimento = prompt("Digite o ano de nascimento: ")
+    let anoNascimento = parseInt(prompt("Digite o ano de nascimento: "))
     let anoAtual = new Date().getFullYear()
     let idade = anoAtual - anoNascimento
 

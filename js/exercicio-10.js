@@ -5,11 +5,11 @@ calcular e escrever o custo final ao consumidor. */
 
 document.getElementById("custoCarro").addEventListener("click", function () {
 
-    let custoFabrica = prompt("Digite o custo de fábrica do carro: ")
+    let custoFabrica = parseFloat(prompt("Digite o custo de fábrica do carro: "))
     let percDistribuidor = (custoFabrica * 28) / 100
     let percImpostos = (custoFabrica * 45) / 100
 
-    let custoFinal = Number(custoFabrica) + Number(percDistribuidor) + Number(percImpostos)
+    let custoFinal = custoFabrica + Number(percDistribuidor) + Number(percImpostos)
 
-    alert("O custo final do carro é: " + custoFinal)
+    alert(`O custo final do carro é: ${custoFinal}`)
 })

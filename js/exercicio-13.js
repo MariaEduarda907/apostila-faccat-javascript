@@ -8,11 +8,11 @@ final é:
 
 document.getElementById("mediaFinal").addEventListener("click", function () {
 
-    let nota1 = prompt("Digite o valor da primeira nota: ")
-    let nota2 = prompt("Digite o valor da segunda nota: ")
-    let nota3 = prompt("Digite o valor da terceira nota: ")
+    let nota1 = parseFloat(prompt("Digite o valor da primeira nota: "))
+    let nota2 = parseFloat(prompt("Digite o valor da segunda nota: "))
+    let nota3 = parseFloat(prompt("Digite o valor da terceira nota: "))
 
-    let media = (Number(nota1) * 2 + (Number(nota2) * 3) + (Number(nota3) * 5)) / 10
+    let media = (nota1 * 2 + (nota2 * 3) + (nota3 * 5)) / 10
 
-    alert("A média final do aluno é: " + media)
+    alert(`A média final do aluno é: ${media}`)
 })

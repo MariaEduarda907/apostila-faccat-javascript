@@ -2,11 +2,8 @@
 
 document.getElementById("antecessor").addEventListener("click", function(){
 
-    let numero = prompt("Digite um número: ")
-    let antecessor = Number(numero) - 1
+    let numero = parseInt(prompt("Digite um número: "))
+    let antecessor = numero - 1
 
-
-    alert("O antecessor de " + numero + " é " + antecessor)
-
-
+    alert(`O antecessor de ${numero} é ${antecessor}`)
 });

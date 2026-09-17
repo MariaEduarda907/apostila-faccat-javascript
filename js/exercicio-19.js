@@ -2,12 +2,12 @@
 
 document.getElementById("maiorValor").addEventListener("click", function () {
 
-    let valor1 = prompt("Digite o primeiro valor: ")
-    let valor2 = prompt("Digite o segundo valor: ")
+    let valor1 = parseFloat(prompt("Digite o primeiro valor: "))
+    let valor2 = parseFloat(prompt("Digite o segundo valor: "))
 
-    if (Number(valor1) > Number(valor2)) {
-        alert("O maior valor é: " + valor1)
+    if (valor1 > valor2) {
+        alert(`O maior valor é: ${valor1}`)
     } else {
-        alert("O maior valor é: " + valor2)
+        alert(`O maior valor é: ${valor2}`)
     }
 })

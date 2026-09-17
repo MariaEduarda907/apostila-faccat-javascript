@@ -4,11 +4,11 @@ escreva o custo total da compra.*/
 
 document.getElementById("macas").addEventListener("click", function () {
 
-    let macas = prompt("Digite a quantidade de maçãs compradas: ")
+    let macas = parseInt(prompt("Digite a quantidade de maçãs compradas: "))
 
-    if (Number(macas) >= 12) {
-        alert("O custo total da compra é: R$ " + (Number(macas) * 1.00).toFixed(2))
+    if (macas >= 12) {
+        alert(`O custo total da compra é: R$ ${(macas * 1.00).toFixed(2)}`)
     } else {
-        alert("O custo total da compra é: R$ " + (Number(macas) * 1.30).toFixed(2))
+        alert(`O custo total da compra é: R$ ${(macas * 1.30).toFixed(2)}`)
     }
 })

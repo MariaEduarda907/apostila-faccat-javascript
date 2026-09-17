@@ -4,16 +4,16 @@ aluno é aprovado). Escrever também a média calculada. */
 
 document.getElementById("mediaAluno").addEventListener("click", function () {
 
-    let nota1 = prompt("Digite a primeira nota: ")
-    let nota2 = prompt("Digite a segunda nota: ")
+    let nota1 = parseFloat(prompt("Digite a primeira nota: "))
+    let nota2 = parseFloat(prompt("Digite a segunda nota: "))
 
-    let media = (Number(nota1) + Number(nota2)) / 2
+    let media = (nota1 + nota2) / 2
     
     if (media >= 6) {
-        alert("O aluno foi aprovado")
+        alert(`O aluno foi aprovado`)
     } else {
-        alert("O aluno foi reprovado")
+        alert(`O aluno foi reprovado`)
     }
 
-    alert("A média final do aluno é: " + media)
+    alert(`A média final do aluno é: ${media}`)
 })
