@@ -17,8 +17,8 @@ document.getElementById("aposentadoria").addEventListener("click", function () {
     let tempoTrabalho = anoAtual - anoIngresso
 
    if(idade >= 65 || tempoTrabalho >= 30 || (idade >= 60 && tempoTrabalho >= 25)) {
-        alert(`Código: ${codEmpregado} \nIdade: ${idade} \nTempo de trabalho: ${tempoTrabalho} \nRequerer aposentadoria`)
+        alert(`Código: ${codEmpregado} \nIdade: ${idade} \nTempo de trabalho: ${tempoTrabalho} anos \nRequerer aposentadoria`)
     }else{
-        alert(`Código: ${codEmpregado} \nIdade: ${idade} \nTempo de trabalho: ${tempoTrabalho} \nNão requerer aposentadoria`)
+        alert(`Código: ${codEmpregado} \nIdade: ${idade} \nTempo de trabalho: ${tempoTrabalho} anos \nNão requerer aposentadoria`)
     }
 })

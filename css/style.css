@@ -1,8 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Roboto", sans-serif;
 }
 
 body {
@@ -18,9 +20,10 @@ header {
 
 .container{
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
     gap: 100px;
     padding: 2rem;
+    margin: 0.9rem 1rem;
 }
 
 .exercises {
@@ -43,10 +46,32 @@ header {
 
 button {
     padding: 0.5rem 1rem;
-    background-color: midnightblue;
+    background-color: rgb(49, 49, 151);
     color: white;
     border: none;
     border-radius: 5px;
     cursor: pointer;
     width: fit-content;
+
+    &:hover{
+        background-color: rgb(13, 13, 82);
+    }
+}
+
+footer{
+    background-color: midnightblue;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+
+    p{
+        padding: 5px;
+    }
+}
+
+@media screen and (max-width: 495px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
 }
